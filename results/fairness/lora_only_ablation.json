@@ -1,0 +1,8 @@
+{
+  "condition": "lora_only_no_cda",
+  "mean_prob_bias": 0.118,
+  "flip_rate": 0.1,
+  "flips": 2,
+  "test_accuracy": 0.7348,
+  "test_macro_f1": 0.7342
+}

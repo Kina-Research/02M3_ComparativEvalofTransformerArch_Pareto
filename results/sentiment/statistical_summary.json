@@ -1,0 +1,83 @@
+{
+  "n_test": 279,
+  "true_distribution": {
+    "negative_0": 150,
+    "positive_1": 129
+  },
+  "majority_baseline": {
+    "majority_class": "negative",
+    "accuracy": 0.5376,
+    "macro_f1": 0.3497
+  },
+  "models": {
+    "encoder_only": {
+      "accuracy": 0.7133,
+      "accuracy_95ci": [
+        0.6631,
+        0.7634
+      ],
+      "macro_f1": 0.713,
+      "macro_f1_95ci": [
+        0.663,
+        0.7633
+      ],
+      "pred_distribution": {
+        "negative_0": 138,
+        "positive_1": 141
+      },
+      "ece_10bin": 0.1693
+    },
+    "decoder_only": {
+      "accuracy": 0.5663,
+      "accuracy_95ci": [
+        0.509,
+        0.6272
+      ],
+      "macro_f1": 0.559,
+      "macro_f1_95ci": [
+        0.4976,
+        0.619
+      ],
+      "pred_distribution": {
+        "negative_0": 165,
+        "positive_1": 114
+      }
+    },
+    "encoder_decoder": {
+      "accuracy": 0.5412,
+      "accuracy_95ci": [
+        0.4875,
+        0.595
+      ],
+      "macro_f1": 0.4165,
+      "macro_f1_95ci": [
+        0.3689,
+        0.4708
+      ],
+      "pred_distribution": {
+        "negative_0": 258,
+        "positive_1": 21
+      }
+    }
+  },
+  "pairwise_mcnemar": {
+    "mbert_vs_bloomz": {
+      "n10": 76,
+      "n01": 35,
+      "p_value": 0.0001246562449063268,
+      "p_holm_bonferroni": 0.0002493124898126536
+    },
+    "mbert_vs_mt5": {
+      "n10": 89,
+      "n01": 41,
+      "p_value": 3.0921923883829104e-05,
+      "p_holm_bonferroni": 9.27657716514873e-05
+    },
+    "bloomz_vs_mt5": {
+      "n10": 56,
+      "n01": 49,
+      "p_value": 0.5583942911655912,
+      "p_holm_bonferroni": 0.5583942911655912
+    }
+  }
+}

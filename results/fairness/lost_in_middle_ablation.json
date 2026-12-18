@@ -1,0 +1,101 @@
+{
+  "n_samples": 60,
+  "conditions": {
+    "encoder_only": {
+      "short_2_fillers": {
+        "beginning": {
+          "accuracy": 0.5833,
+          "macro_f1": 0.5688
+        },
+        "middle": {
+          "accuracy": 0.5667,
+          "macro_f1": 0.5335
+        },
+        "end": {
+          "accuracy": 0.5167,
+          "macro_f1": 0.4492
+        },
+        "middle_vs_boundary_acc_drop": -0.0167
+      },
+      "long_6_fillers": {
+        "beginning": {
+          "accuracy": 0.5833,
+          "macro_f1": 0.5628
+        },
+        "middle": {
+          "accuracy": 0.5333,
+          "macro_f1": 0.4608
+        },
+        "end": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3608
+        },
+        "middle_vs_boundary_acc_drop": 0.0083
+      }
+    },
+    "decoder_only": {
+      "short_2_fillers": {
+        "beginning": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333
+        },
+        "middle": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333
+        },
+        "end": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333
+        },
+        "middle_vs_boundary_acc_drop": 0.0
+      },
+      "long_6_fillers": {
+        "beginning": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333
+        },
+        "middle": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333
+        },
+        "end": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333
+        },
+        "middle_vs_boundary_acc_drop": 0.0
+      }
+    },
+    "encoder_decoder": {
+      "short_2_fillers": {
+        "beginning": {
+          "accuracy": 0.5333,
+          "macro_f1": 0.4034
+        },
+        "middle": {
+          "accuracy": 0.5333,
+          "macro_f1": 0.4034
+        },
+        "end": {
+          "accuracy": 0.5333,
+          "macro_f1": 0.4034
+        },
+        "middle_vs_boundary_acc_drop": 0.0
+      },
+      "long_6_fillers": {
+        "beginning": {
+          "accuracy": 0.5167,
+          "macro_f1": 0.3693
+        },
+        "middle": {
+          "accuracy": 0.5167,
+          "macro_f1": 0.3693
+        },
+        "end": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333
+        },
+        "middle_vs_boundary_acc_drop": -0.0083
+      }
+    }
+  }
+}
