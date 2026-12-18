@@ -1,0 +1,44 @@
+{
+  "encoder_only": {
+    "clean": {
+      "accuracy": 0.7133,
+      "macro_f1": 0.713
+    },
+    "noise_10pct": {
+      "accuracy": 0.6523,
+      "macro_f1": 0.6509
+    },
+    "token_del_15pct": {
+      "accuracy": 0.7025,
+      "macro_f1": 0.7018
+    }
+  },
+  "decoder_only": {
+    "clean": {
+      "accuracy": 0.5663,
+      "macro_f1": 0.559
+    },
+    "noise_10pct": {
+      "accuracy": 0.5735,
+      "macro_f1": 0.5703
+    },
+    "token_del_15pct": {
+      "accuracy": 0.5484,
+      "macro_f1": 0.5453
+    }
+  },
+  "encoder_decoder": {
+    "clean": {
+      "accuracy": 0.5412,
+      "macro_f1": 0.4165
+    },
+    "noise_10pct": {
+      "accuracy": 0.552,
+      "macro_f1": 0.4176
+    },
+    "token_del_15pct": {
+      "accuracy": 0.552,
+      "macro_f1": 0.4461
+    }
+  }
+}

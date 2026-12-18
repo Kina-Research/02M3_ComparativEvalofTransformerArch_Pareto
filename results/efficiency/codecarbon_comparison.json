@@ -1,0 +1,26 @@
+{
+  "encoder_only": {
+    "project_name": "encoder_only_inference",
+    "emissions_kg_co2eq": 1.7485633917564538e-07,
+    "energy_kwh": 7.095578426962844e-06,
+    "duration_s": 1.8369859000085853,
+    "cpu_power_w": 2.9437166384885276,
+    "country_iso_code": "ETH"
+  },
+  "decoder_only": {
+    "project_name": "decoder_only_inference",
+    "emissions_kg_co2eq": 4.149251603354277e-06,
+    "energy_kwh": 0.00016837445129871674,
+    "duration_s": 40.179564600024605,
+    "cpu_power_w": 4.201784918189354,
+    "country_iso_code": "ETH"
+  },
+  "encoder_decoder": {
+    "project_name": "encoder_decoder_inference",
+    "emissions_kg_co2eq": 7.676392096201787e-07,
+    "energy_kwh": 3.1150396040262086e-05,
+    "duration_s": 7.071751500014216,
+    "cpu_power_w": 3.680824679431269,
+    "country_iso_code": "ETH"
+  }
+}

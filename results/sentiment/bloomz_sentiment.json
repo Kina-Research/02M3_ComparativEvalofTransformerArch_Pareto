@@ -1,0 +1,42 @@
+{
+  "model": "BLOOMZ-560M",
+  "hf_id": "bigscience/bloomz-560m",
+  "task": "sentiment",
+  "eval_split": "test",
+  "params": {
+    "total": 560001024,
+    "trainable": 786432
+  },
+  "training_wall_s": 12755.91,
+  "peak_rss_gb": 6.815,
+  "accuracy": 0.5663082437275986,
+  "macro_f1": 0.5589653145208702,
+  "unparsed_outputs": 128,
+  "classification_report": {
+    "negative": {
+      "precision": 0.5878787878787879,
+      "recall": 0.6466666666666666,
+      "f1-score": 0.6158730158730159,
+      "support": 150.0
+    },
+    "positive": {
+      "precision": 0.5350877192982456,
+      "recall": 0.4728682170542636,
+      "f1-score": 0.5020576131687243,
+      "support": 129.0
+    },
+    "accuracy": 0.5663082437275986,
+    "macro avg": {
+      "precision": 0.5614832535885168,
+      "recall": 0.5597674418604651,
+      "f1-score": 0.5589653145208702,
+      "support": 279.0
+    },
+    "weighted avg": {
+      "precision": 0.5634700142340211,
+      "recall": 0.5663082437275986,
+      "f1-score": 0.5632486898914617,
+      "support": 279.0
+    }
+  }
+}

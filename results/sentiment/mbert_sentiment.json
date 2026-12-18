@@ -1,0 +1,50 @@
+{
+  "model": "mBERT-Amharic",
+  "hf_id": "Davlan/bert-base-multilingual-cased-finetuned-amharic",
+  "task": "sentiment",
+  "eval_split": "test",
+  "params": {
+    "total": 177854978,
+    "trainable": 177854978
+  },
+  "training_wall_s": 2383.15,
+  "peak_rss_gb": 3.731,
+  "accuracy": 0.7132616487455197,
+  "macro_f1": 0.712962962962963,
+  "dev_metrics": {
+    "eval_loss": 0.6170580983161926,
+    "eval_accuracy": 0.7455197132616488,
+    "eval_macro_f1": 0.7442052659443964,
+    "eval_runtime": 22.2926,
+    "eval_samples_per_second": 12.515,
+    "eval_steps_per_second": 0.807,
+    "epoch": 3.0
+  },
+  "classification_report": {
+    "negative": {
+      "precision": 0.7536231884057971,
+      "recall": 0.6933333333333334,
+      "f1-score": 0.7222222222222222,
+      "support": 150.0
+    },
+    "positive": {
+      "precision": 0.6737588652482269,
+      "recall": 0.7364341085271318,
+      "f1-score": 0.7037037037037037,
+      "support": 129.0
+    },
+    "accuracy": 0.7132616487455197,
+    "macro avg": {
+      "precision": 0.713691026827012,
+      "recall": 0.7148837209302326,
+      "f1-score": 0.712962962962963,
+      "support": 279.0
+    },
+    "weighted avg": {
+      "precision": 0.7166966733974582,
+      "recall": 0.7132616487455197,
+      "f1-score": 0.7136598964555954,
+      "support": 279.0
+    }
+  }
+}

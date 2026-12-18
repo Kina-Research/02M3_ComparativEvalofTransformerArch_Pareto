@@ -1,0 +1,58 @@
+{
+  "encoder_only": {
+    "model": "mBERT-Amharic",
+    "hf_id": "Davlan/bert-base-multilingual-cased-finetuned-amharic",
+    "params": {
+      "total": 177854978,
+      "trainable": 177854978
+    },
+    "peak_rss_gb": 0.816,
+    "mean_latency_ms": 59.23,
+    "median_latency_ms": 57.01,
+    "min_latency_ms": 50.16,
+    "max_latency_ms": 82.66,
+    "throughput_samples_per_s": 16.88
+  },
+  "decoder_only": {
+    "model": "BLOOMZ-560M",
+    "hf_id": "bigscience/bloomz-560m",
+    "params": {
+      "total": 559214592,
+      "trainable": 559214592
+    },
+    "peak_rss_gb": 3.854,
+    "mean_latency_ms": 1833.03,
+    "median_latency_ms": 1802.88,
+    "min_latency_ms": 1613.79,
+    "max_latency_ms": 2297.01,
+    "throughput_samples_per_s": 0.55,
+    "summarization_latency": {
+      "mean_latency_ms": 6181.28,
+      "median_latency_ms": 6148.35,
+      "min_latency_ms": 6040.82,
+      "max_latency_ms": 6345.48,
+      "throughput_samples_per_s": 0.16
+    }
+  },
+  "encoder_decoder": {
+    "model": "mT5-small",
+    "hf_id": "google/mt5-small",
+    "params": {
+      "total": 300176768,
+      "trainable": 300176768
+    },
+    "peak_rss_gb": 2.728,
+    "mean_latency_ms": 242.35,
+    "median_latency_ms": 246.2,
+    "min_latency_ms": 208.54,
+    "max_latency_ms": 299.16,
+    "throughput_samples_per_s": 4.13,
+    "summarization_latency": {
+      "mean_latency_ms": 603.89,
+      "median_latency_ms": 602.68,
+      "min_latency_ms": 568.27,
+      "max_latency_ms": 654.12,
+      "throughput_samples_per_s": 1.66
+    }
+  }
+}

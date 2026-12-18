@@ -1,0 +1,59 @@
+{
+  "encoder_only": {
+    "variant_accuracies": {
+      "original": 0.7133,
+      "suffix_neutral": 0.6057,
+      "prefix_neutral": 0.4803,
+      "reversed": 0.6989,
+      "shuffled": 0.7133
+    },
+    "variant_macro_f1": {
+      "original": 0.713,
+      "suffix_neutral": 0.58,
+      "prefix_neutral": 0.3574,
+      "reversed": 0.6952,
+      "shuffled": 0.7106
+    },
+    "suffix_acc_delta": -0.1076,
+    "suffix_f1_delta": -0.133,
+    "pf_index": 0.233
+  },
+  "decoder_only": {
+    "variant_accuracies": {
+      "original": 0.5663,
+      "suffix_neutral": 0.5591,
+      "prefix_neutral": 0.5735,
+      "reversed": 0.5806,
+      "shuffled": 0.5556
+    },
+    "variant_macro_f1": {
+      "original": 0.559,
+      "suffix_neutral": 0.5508,
+      "prefix_neutral": 0.5556,
+      "reversed": 0.5764,
+      "shuffled": 0.5484
+    },
+    "suffix_acc_delta": -0.0072,
+    "suffix_f1_delta": -0.0082,
+    "pf_index": 0.025
+  },
+  "encoder_decoder": {
+    "variant_accuracies": {
+      "original": 0.5412,
+      "suffix_neutral": 0.5591,
+      "prefix_neutral": 0.5591,
+      "reversed": 0.5627,
+      "shuffled": 0.5627
+    },
+    "variant_macro_f1": {
+      "original": 0.4165,
+      "suffix_neutral": 0.405,
+      "prefix_neutral": 0.427,
+      "reversed": 0.4484,
+      "shuffled": 0.4572
+    },
+    "suffix_acc_delta": 0.0179,
+    "suffix_f1_delta": -0.0115,
+    "pf_index": 0.0215
+  }
+}

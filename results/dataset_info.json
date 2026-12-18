@@ -1,0 +1,49 @@
+{
+  "sentiment": {
+    "name": "amharic-sentiment",
+    "splits": {
+      "train": {
+        "num_examples": 2215,
+        "columns": [
+          "clean_tweet",
+          "label"
+        ]
+      },
+      "dev": {
+        "num_examples": 279,
+        "columns": [
+          "clean_tweet",
+          "label"
+        ]
+      },
+      "test": {
+        "num_examples": 279,
+        "columns": [
+          "clean_tweet",
+          "label"
+        ]
+      }
+    }
+  },
+  "summarization": {
+    "name": "amharic-summarization-eval-500",
+    "splits": {
+      "train": {
+        "num_examples": 400,
+        "columns": [
+          "instruction",
+          "extractive_text",
+          "summary"
+        ]
+      },
+      "test": {
+        "num_examples": 100,
+        "columns": [
+          "instruction",
+          "extractive_text",
+          "summary"
+        ]
+      }
+    }
+  }
+}

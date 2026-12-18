@@ -1,0 +1,12 @@
+{
+  "python": "3.13.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "logical_cpus": 8,
+  "ram_gb": 16.98,
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.0",
+  "cuda_available": false,
+  "torch_threads": 4,
+  "peft": "0.21.2"
+}
