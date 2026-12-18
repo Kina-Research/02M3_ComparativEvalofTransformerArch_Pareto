@@ -1,111 +1,122 @@
-"""Shared utilities: config loading, seeding, environment capture, JSON I/O.
-
-This module deliberately avoids importing torch at module load time so that the
-CPU-only parts of the pipeline (preprocessing, statistics, table generation)
-work without a deep-learning stack installed.
-"""
+"""Shared utilities: seeding, timing, memory, CodeCarbon, JSON I/O."""
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import platform
 import random
-import sys
+import time
+from contextlib import contextmanager
 from pathlib import Path
-from typing import Any
 
 import numpy as np
-import yaml
+import psutil
+import torch
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_CONFIG = REPO_ROOT / "configs" / "experiment_config.yaml"
-MODEL_KEYS = ("mbert", "mt5", "bloomz")
-ARCH_LABEL = {"mbert": "Encoder-only", "mt5": "Encoder-Decoder", "bloomz": "Decoder-only"}
+from src.config import CODECARBON_DIR, SEED
 
 
-def load_config(path: str | os.PathLike | None = None) -> dict[str, Any]:
-    with open(path or DEFAULT_CONFIG, encoding="utf-8") as f:
-        return yaml.safe_load(f)
-
-
-def set_all_seeds(seed: int, deterministic: bool = True) -> None:
-    """Seed Python, NumPy, PyTorch (CPU+CUDA) and Hugging Face."""
-    os.environ["PYTHONHASHSEED"] = str(seed)
-    os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
+def set_seed(seed: int = SEED) -> None:
     random.seed(seed)
     np.random.seed(seed)
+    torch.manual_seed(seed)
+    os.environ["PYTHONHASHSEED"] = str(seed)
+
+
+def environment_info() -> dict:
+    import transformers
+    info = {
+        "python": platform.python_version(),
+        "platform": platform.platform(),
+        "processor": platform.processor(),
+        "logical_cpus": os.cpu_count(),
+        "ram_gb": round(psutil.virtual_memory().total / 1e9, 2),
+        "torch": torch.__version__,
+        "transformers": transformers.__version__,
+        "cuda_available": torch.cuda.is_available(),
+        "torch_threads": torch.get_num_threads(),
+    }
     try:
-        import torch
-
-        torch.manual_seed(seed)
-        torch.cuda.manual_seed_all(seed)
-        if deterministic:
-            torch.backends.cudnn.deterministic = True
-            torch.backends.cudnn.benchmark = False
-            # warn_only: some CUDA kernels have no deterministic variant.
-            torch.use_deterministic_algorithms(True, warn_only=True)
-        from transformers import set_seed
-
-        set_seed(seed)
+        import peft
+        info["peft"] = peft.__version__
     except ImportError:
         pass
+    return info
 
 
-def capture_environment() -> dict[str, Any]:
-    """Record software/hardware versions for the run manifest."""
-    env: dict[str, Any] = {"python": sys.version.split()[0], "platform": platform.platform()}
-    for mod in ("torch", "transformers", "peft", "datasets", "accelerate", "numpy",
-                "sacrebleu", "bert_score", "codecarbon", "sklearn", "scipy"):
-        try:
-            env[mod] = __import__(mod).__version__
-        except Exception:  # noqa: BLE001
-            env[mod] = None
+def rss_gb() -> float:
+    return psutil.Process().memory_info().rss / 1e9
+
+
+class PeakRSS:
+    """Samples the resident set size of this process in a background thread."""
+
+    def __init__(self, interval: float = 0.2):
+        import threading
+        self.interval = interval
+        self.peak = rss_gb()
+        self._stop = threading.Event()
+        self._t = threading.Thread(target=self._run, daemon=True)
+
+    def _run(self):
+        while not self._stop.is_set():
+            self.peak = max(self.peak, rss_gb())
+            time.sleep(self.interval)
+
+    def __enter__(self):
+        self._t.start()
+        return self
+
+    def __exit__(self, *exc):
+        self._stop.set()
+        self._t.join()
+        self.peak = max(self.peak, rss_gb())
+
+
+@contextmanager
+def carbon_tracker(project_name: str):
+    """CodeCarbon tracker in offline mode (Ethiopia grid), writing to logs/codecarbon/."""
+    from codecarbon import OfflineEmissionsTracker
+    CODECARBON_DIR.mkdir(parents=True, exist_ok=True)
+    tracker = OfflineEmissionsTracker(
+        project_name=project_name,
+        country_iso_code="ETH",
+        output_dir=str(CODECARBON_DIR),
+        output_file="emissions.csv",
+        log_level="error",
+        save_to_file=True,
+    )
+    tracker.start()
+    result = {}
     try:
-        import torch
+        yield result
+    finally:
+        emissions = tracker.stop()
+        data = tracker.final_emissions_data
+        result.update({
+            "project_name": project_name,
+            "emissions_kg_co2eq": float(emissions or 0.0),
+            "energy_kwh": float(getattr(data, "energy_consumed", 0.0) or 0.0),
+            "duration_s": float(getattr(data, "duration", 0.0) or 0.0),
+            "cpu_power_w": float(getattr(data, "cpu_power", 0.0) or 0.0),
+            "country_iso_code": "ETH",
+        })
 
-        if torch.cuda.is_available():
-            p = torch.cuda.get_device_properties(0)
-            env["gpu"] = p.name
-            env["gpu_memory_gb"] = round(p.total_memory / 1024**3, 2)
-            env["cuda"] = torch.version.cuda
-        else:
-            env["gpu"] = None
-    except ImportError:
-        env["gpu"] = None
-    return env
 
-
-def save_json(obj: Any, path: str | os.PathLike) -> None:
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
+def save_json(obj, path: Path) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=2, default=_json_default)
+        json.dump(obj, f, ensure_ascii=False, indent=2, default=float)
 
 
-def load_json(path: str | os.PathLike) -> Any:
+def load_json(path: Path):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
 
-def _json_default(o: Any) -> Any:
-    if isinstance(o, (np.integer,)):
-        return int(o)
-    if isinstance(o, (np.floating,)):
-        return float(o)
-    if isinstance(o, np.ndarray):
-        return o.tolist()
-    raise TypeError(f"Not JSON serialisable: {type(o)}")
-
-
-def sha256_file(path: str | os.PathLike) -> str:
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
-
-
-def run_dir(results_dir: str | os.PathLike, task: str, model: str, condition: str, seed: int) -> Path:
-    """Canonical location of one run's raw outputs."""
-    return Path(results_dir) / "raw" / task / model / condition / f"seed{seed}"
+def count_parameters(model) -> dict:
+    total = sum(p.numel() for p in model.parameters())
+    trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    return {"total": int(total), "trainable": int(trainable)}
 
