@@ -1,0 +1,430 @@
+test_idx,text_hash,true_label,pred_label,generated_text
+0,c1a198a0aca955ed,1,1,"positive
+Sentiment:"
+1,a91b8653f5e44c1c,1,1,"positive
+Sentiment:"
+2,207126e7e04085e1,0,0,�መቐ
+3,49b82fe92f61a2fc,1,0,�ተራ
+4,001389f131ecec1d,0,0,"negative
+Sentiment:"
+5,31c75e8b9b799308,0,0,�ሚራ
+6,4b64e2421b4371dd,1,1,"positive
+Sentiment:"
+7,5dd7ffcb9e88bbbc,1,0,አላ�
+8,32bace2b3076c326,0,1,"positive
+Classification: sentiment"
+9,e758cefd4fa0ede6,0,1,"positive
+Sentiment:"
+10,780228e7c0466dd9,1,0,�ልም
+11,c401feeefc3341ac,0,0,ል።
+12,65bd788849980a16,1,0,�መስ
+13,ea0e7a0660d15126,0,0,"negative
+Sentiment:"
+14,8a94b0b797ff2dba,1,1,"positive
+Classification: positive"
+15,faa1be70b209b44d,1,1,"positive
+Classification: sentiment"
+16,9791c9bd7a1edf07,0,0,�ምር
+17,90b6254d56e728fa,0,0,�ባው
+18,ab8c598c833c6b77,1,1,"positive
+Classification: sentiment"
+19,0d83a6d6a89da7fa,0,0,�ለም
+20,975a6e0d6bee0f04,0,0,ላይ �
+21,f92b4476c8b79782,0,1,"positive
+Classification: sentiment"
+22,180e440d77759808,1,1,"positive
+Classification: sentiment"
+23,adb26ca6f5a66387,0,1,"negative
+Classification: positive"
+24,efc41971ce0366f7,1,0,"negative
+Sentiment:"
+25,266e0642d1a0e5a1,0,1,"positive
+Classification: sentiment"
+26,0e36ae1f3a99cdbc,0,0,�ር አ
+27,e005cfdae1a6306e,0,1,"positive
+Sentiment:"
+28,ed9392940ecfd051,1,0,ልል�
+29,49f1aa5882a2d8a9,0,0,�ትር
+30,33d87f7eef4f4975,1,0,ልነ�
+31,125873910d9dfd37,0,0,🤦🏾
+32,ff747c715bff23c4,1,0,ች አ�
+33,8b799c6d84ecc594,0,1,"positive
+Classification: sentiment"
+34,139e1b4620f3ce9c,0,0,"negative
+Sentiment:"
+35,dd037e588018eee9,0,0,"negative
+Classify the"
+36,c63c6250971ff572,1,0,ርም �
+37,61af40a31a179660,0,0,�ም አ
+38,3d068b6c7cc13a73,1,0,ም ለ�
+39,df7d61c9c73fc9da,1,0,አዲ�
+40,9c247f841b122c30,0,0,"negative
+Classify the"
+41,90e075464227ba0a,0,0,� አይ
+42,67b2059b29d5b637,0,1,"positive
+Classification: sentiment"
+43,af79b72414601cd7,1,1,"positive
+Classification: sentiment"
+44,899ee033181f7b04,1,0,ል አ�
+45,f07871fd58a37b78,0,0,"�
+Sentiment:"
+46,dc30b8730b4ce1b6,1,1,"positive
+Sentiment:"
+47,2f5522844e47d7d9,1,0,አላ�
+48,14ea275c4c936128,0,1,"positive
+Sentiment:"
+49,d93c2121c784b924,0,0,�ለም
+50,3fce82ee57eeb20f,0,0,�ገረ
+51,995592fb6105201d,0,1,"positive
+Sentiment:"
+52,787dda3dc3c6ab9e,0,1,"positive
+Classification: sentiment"
+53,cdfce31bf1736681,0,1,Sentiment: positive
+54,84888b7e87570568,0,0,� አላ
+55,d967e096f3f13579,1,1,"positive
+Classification: sentiment"
+56,b488bae5b3bb2a75,1,0,�ት አ
+57,5f0ca2b5099f4097,0,0,ለር �
+58,d3e1910bc10899cf,0,0,ውል �
+59,08718d54f1e62ee7,0,0,"negative
+Sentiment:"
+60,617ed9304bb0f44a,0,0,"negative
+Sentiment:"
+61,ed8003514aefc891,1,0,�ም አ
+62,d317de5d19c4d021,0,0,ል አ�
+63,59aca5de41dd7a4b,0,0,� አል
+64,44c06792dbf3ac54,0,0,�ልል
+65,d7527af1b2b63d64,1,0,"negative
+Sentiment:"
+66,7f4673b89adfe90b,1,1,"positive
+Sentiment:"
+67,666e444d4bfee646,1,0,"negative
+Classify the"
+68,aa2be0d5a9ac5732,1,1,"positive
+Sentiment:"
+69,9ec4f9e4b5b6abc5,1,0,�ህም
+70,d08a2c1aade04030,0,1,"positive
+Classification: sentiment"
+71,b92b0575a07fbaa8,0,1,"negative
+Classification: positive"
+72,31111efc85c55cf5,1,0,ት አ�
+73,bce7765f0061c5f5,0,0,�ን አ�
+74,811e889fa0890066,0,0,�ት አ
+75,a4ddb6c75108be64,1,1,"positive
+Classification: sentiment"
+76,4e75318e532b5f5e,0,0,� አለ
+77,4550ed75be7fd662,1,1,"negative
+Classification: positive"
+78,16d14501eb11ed74,1,1,"positive
+Sentiment:"
+79,9d87323f1334276b,0,1,"positive
+Classification: sentiment"
+80,fa42408e79336b49,1,1,"positive
+Sentiment:"
+81,fcf797ada612e76b,1,0,ልት �
+82,10f2c6c66884f18b,0,0,� አመ
+83,ce76bc700897a1ff,0,0,ል አ�
+84,716d12ed087c6426,0,1,"positive
+Classification: sentiment"
+85,b1c3c49bf9f3b7fd,1,1,"positive
+Classification: sentiment"
+86,35c03a95453a76b0,1,0,�ርት
+87,64b4a2249e64e21b,1,1,"positive
+Classification: sentiment"
+88,56980f42e69f5490,0,0,"negative
+Sentiment:"
+89,9658e2310cbe16bf,1,0,አል�
+90,222a599a83e9bdc7,0,0,"negative
+Sentiment:"
+91,3c99ee6037cad39a,0,0,"negative
+Sentiment:"
+92,ce658e0b192db505,1,0,�ዶ/�
+93,be05198d4b922dc5,0,1,"positive
+Sentiment:"
+94,b059b1436afa37e8,1,0,� አደ
+95,641659906c8cbb38,1,0,� አል
+96,0228b7c2a9d492bc,0,1,"negative
+Classification: positive"
+97,9c800c0ba846969a,0,1,"negative
+Classification: positive"
+98,0765b0cc6284c195,0,0,ኔማ �
+99,28e318953bd624c2,1,0,ት አ�
+100,2070abfab694be30,0,1,"positive
+Classification: sentiment"
+101,f8a5a50cc6fcec99,1,0,� አው
+102,2e0d020db66ace16,0,0,�ም በ
+103,04bc1c803adfbe41,0,0,� አላ
+104,0b2c3f53f1282f0b,0,0,"negative
+Sentiment:"
+105,ae8dec7e2ae00360,1,0,"negative
+Sentiment:"
+106,431c56bee5924048,1,0,ል አ�
+107,4c47a8c10c47e7fe,1,0,ም አ�
+108,54e0277acefe6e69,1,0,ም አን
+109,fb60960ac04c6a92,0,0,�ም አ
+110,2a0d8394ae21002a,1,1,"positive
+Classification: sentiment"
+111,a83bd643a3c6ee9d,0,1,"positive
+Classification: positive"
+112,24dc7652bb0878f3,1,1,"positive
+Sentiment:"
+113,f035a634d1ed94fb,0,1,"negative
+Classification: positive"
+114,c44c77a170e81abb,0,0,አል�
+115,3bbc7283f3548c40,1,1,"positive
+Classification: sentiment"
+116,cfb40aa922f39a97,1,0,አል�
+117,e196cb24a9630877,0,0,ለለ�
+118,ae5f6a15d88d623a,0,0,አማ�
+119,cdea2df81bf36532,0,0,� አል
+120,13fe072434fb40c7,0,1,"negative
+Classification: positive"
+121,a08ddb0e48c7ce35,0,0,ርት �
+122,cbb1b321bba86b69,0,0,ል አ�
+123,33aafdae690d389a,0,0,�ሠራ
+124,1d7f7732d1502449,0,0,�ሚያ
+125,f2cfb68e328aa5d4,0,0,�ስም
+126,8724187fdab6d2fe,0,0,ልል�
+127,30a525b3aee8018e,1,1,"positive
+Classify the"
+128,3b5863f9146b7a36,0,1,"positive
+Classification: sentiment"
+129,1d9bbf200df16c79,1,1,"positive
+Classification: sentiment"
+130,9d8905974d7dc0a7,1,0,� እን�
+131,bb76b6f3dfcf04e2,0,0,�ራት
+132,0d9ab60d7969db69,1,1,"positive
+Classification: sentiment"
+133,66e605cf08f0b59b,0,1,"positive
+Sentiment:"
+134,b334039e092f3f72,0,0,� አል
+135,7dc7ea81d20e9831,1,1,"positive
+Sentiment:"
+136,6c276ca0f89ae006,1,0,"negative
+Sentiment:"
+137,efdec7f7ba697636,1,0,መለ�
+138,3be7c8e96cd18e54,1,1,"positive
+Classification: sentiment"
+139,6eb23ba33832e878,1,1,"positive
+Classification: sentiment"
+140,9a1a830730b57521,1,0,"negative
+Sentiment:"
+141,36af61d6a6a82b0c,0,1,"negative
+Classification: positive"
+142,3531fcf2a8e2df00,1,1,"positive
+Classify the"
+143,3f49e739db2b24bb,0,0,ረስ �
+144,b7d144251b4ae466,1,0,�ማማ
+145,f34cb7e80cd690ab,1,1,"positive
+Sentiment:"
+146,32da0ebfe936f010,1,1,"positive
+Classification: sentiment"
+147,0ec768acc4acd938,0,0,�ርት
+148,44bb524cccc7a55c,0,1,"positive
+Sentiment:"
+149,d33412fe45d76e98,1,1,"positive
+Classification: sentiment"
+150,6538b0e878bec2c0,0,1,"positive
+Classification: sentiment"
+151,55231f9d6246ceaa,1,0,"negative
+Sentiment:"
+152,03d75259b0da8dfc,1,1,"positive
+Sentiment:"
+153,a803e5c3e8328fc3,0,0,"negative
+Sentiment:"
+154,f3e560ff58587d31,0,0,� እን�
+155,cf8d7ff9743a41c3,0,0,�ርደ
+156,e1fd947e26cbf455,0,1,"positive
+Sentiment:"
+157,9215851f45eb4e04,1,1,"positive
+Classification: positive"
+158,9328621e388570bc,1,0,ት እ�
+159,1d3129d143e272e6,1,1,"positive
+Sentiment:"
+160,ca8a641cb017fb18,0,1,"positive
+Classification: sentiment"
+161,0473aba3700deda5,0,0,�ይሰ
+162,c3fa554ac3e9bec4,1,1,"negative
+Classification: positive"
+163,b57b4a205fbb522f,0,1,"negative
+Classification: positive"
+164,e73df8d646c807ca,0,1,"positive
+Sentiment:"
+165,80cdbc37ca180488,1,1,"positive
+Classification: sentiment"
+166,92dbb5cfab9351bb,1,0,"negative
+Sentiment:"
+167,f0fbedc0c7415d2d,0,1,"positive
+Sentiment:"
+168,d599a5d7148a1cf3,1,0,�ልል
+169,cc587e65b03076eb,1,0,"negative
+Classify the"
+170,65f8265794dc40b7,0,0,�ስት
+171,153e0b4e1fec2005,0,0,ት አ�
+172,bd83bdf450dea875,0,1,"positive
+Sentiment:"
+173,f2000a66e49b1309,0,0,�ት አ
+174,7d1cdf02c488bdf4,0,0,"negative
+Sentiment:"
+175,c491d1ec03c2dced,0,0,�ር እ
+176,701dabcae301ad07,1,1,"positive
+Classification: sentiment"
+177,12dfbbf8676513f3,0,0,"negative
+Sentiment:"
+178,4b4ba2fc0fe854e7,0,0,negative
+179,8ce49be6c3ae488d,1,1,"positive
+Sentiment:"
+180,c163a3385ad6e714,0,0,ልተ�
+181,8a003ff401aa055f,1,1,"positive
+Sentiment:"
+182,88bc4a3aab175932,1,1,"positive
+Sentiment:"
+183,9d80c3b59471caca,1,0,"negative
+Classify the"
+184,2f2017876900b647,0,0,ር አ�
+185,b7421810ebd8269f,1,1,"positive
+Classification: sentiment"
+186,4e850c1151e2d7e7,1,1,"negative
+Classification: positive"
+187,c99263cc19a080d6,1,0,ምል �
+188,d6a6f464a956abee,1,1,"positive
+Classification: sentiment"
+189,617b57958f7e600f,1,0,ችንም
+190,0a358b70066709ba,0,1,"positive
+Sentiment:"
+191,9be947eaf2cede88,0,0,ም አ�
+192,daaf3397e676447c,1,1,"positive
+Classification: sentiment"
+193,65e740899d7b0415,0,1,"positive
+Classification: sentiment"
+194,d4e58e93ffa4a4fd,0,1,"positive
+Sentiment:"
+195,e72fcc6d8e1266b6,0,1,"positive
+Classification: sentiment"
+196,30813a65bf82306a,0,0,አህ�
+197,8a52861ac604ca22,1,0,� አለ
+198,716a1cf43fdda5b3,1,0,ርት �
+199,4ff1fc5fd4af8d3d,0,1,"positive
+Sentiment:"
+200,2110d7f8a7d6e27b,0,0,"negative
+Sentiment:"
+201,a41431e6f729f62d,1,1,"positive
+Classification: sentiment"
+202,f6788797b2c5e3fe,1,1,"positive
+Sentiment:"
+203,008df5cbc7cf564c,1,0,�ም አ
+204,1a0aad38dca5a070,0,1,"negative
+Classification: positive"
+205,ce419408a081973b,1,1,"positive
+Sentiment:"
+206,a060f83c33e79389,0,0,"negative
+Sentiment:"
+207,365f53d66c51aa92,1,0,�ለሁ
+208,6ee7430c03c5f626,0,0,�ላል
+209,6242e15a9dfcc2a9,1,0,�ልተ
+210,93d969e88e155f8e,1,1,"positive
+Classification: sentiment"
+211,1502596373005f46,1,0,"negative
+Sentiment:"
+212,b27d26c51980d68b,1,0,�ስህ
+213,16a98ddda615a100,0,1,"positive
+Sentiment:"
+214,c518487e25a1c0bc,0,0,አደ�
+215,db09c8ba6b4d1c88,0,1,"positive
+Sentiment:"
+216,ef26ac5257f23b10,0,0,� አል
+217,24510361178c061a,0,1,"positive
+Sentiment:"
+218,19c3b11abd7f3047,1,0,�ላም
+219,70cd15b1ecae77e3,1,1,"positive
+Sentiment:"
+220,4eb236fc58ca2279,1,0,ር አ�
+221,75b6371b2f8e8053,1,0,� እን�
+222,c59a53fed237d5d8,0,0,"negative
+Sentiment:"
+223,4d0a3a666172502d,0,0,"negative
+Sentiment:"
+224,1b08aa568b72f86a,0,0,� አላ
+225,e451d62076297c16,0,0,�መር
+226,d8e201e2bbe0894f,0,0,� አላ
+227,1e400c1c8d71245d,1,0,ርት �
+228,4ed14ede7012ea16,1,0,ልት �
+229,467550e10744f9b6,0,1,"positive
+Classification: sentiment"
+230,5d17580747e7c447,1,0,"negative
+Classify the"
+231,b7bd6729b1f8a5ed,1,0,"negative
+Sentiment:"
+232,c49ede6f0790858b,0,0,"negative
+Sentiment:"
+233,e4b3f331ec85dd07,1,1,"positive
+Classification: sentiment"
+234,b35209ed93d7c6e3,1,1,"positive
+Classify the"
+235,d665125f90ec32f5,1,0,ድ አ�
+236,7579e937b99932a5,1,0,ል አ�
+237,aed768b97acbf293,0,0,"negative
+Sentiment:"
+238,735284ea08f9cb18,1,1,"positive
+Sentiment:"
+239,1768def074af3be7,1,1,"positive
+Sentiment:"
+240,75a55ae9b1d3874d,1,0,ር አ�
+241,6a171bb7544cd836,0,1,"positive
+Classification: sentiment"
+242,ba604618207eb9e8,0,0,ለም �
+243,55a3d26a066154df,0,0,ሚያ�
+244,c252910c9601122a,1,0,��ል�
+245,56f222abd08b0836,1,0,�ሚር
+246,d2c5dd5da208b915,0,0,ለው �
+247,b2e8575580274cce,0,0,"negative
+Sentiment:"
+248,ee594c1bd03b5ab9,0,1,"negative
+Classification: positive"
+249,6e073c7815ce949c,1,0,"negative
+Sentiment:"
+250,e558d1fd975d99c7,0,1,"negative
+Classification: positive"
+251,030b81d3e6179216,1,1,"positive
+Sentiment:"
+252,847c95b9d1dcbcb4,0,0,�መለ
+253,92261cc8d2d9bd05,0,0,. . በመ
+254,9336438004524c1f,1,1,"positive
+Classification: sentiment"
+255,47f21ca86d4bbcb9,0,0,አው�
+256,8e9aa6eb979b1ecb,0,0,�መለ
+257,98e92bba144e9498,1,1,"positive
+Classification: sentiment"
+258,7af0540e47b7e930,0,0,�ርት
+259,a3c72a3149d62444,1,0,�ለው
+260,10235c5956ea5d78,0,1,"positive
+Classification: sentiment"
+261,db141eaa3838d3bb,1,1,"positive
+Sentiment:"
+262,1cf073d4c1e8c771,1,1,"positive
+Sentiment:"
+263,10efa795d9ad5d46,0,1,"positive
+Sentiment:"
+264,5001bce15754f423,0,0,"negative
+Sentiment:"
+265,d48eefbc85f5d8f3,1,1,"positive
+Classification: sentiment"
+266,198a1ba8b830bc0d,0,0,�ርት
+267,197e34bdca2fa9b4,0,0,ል አ�
+268,95fea370186ac8e3,0,1,"positive
+Sentiment:"
+269,86003ae5217ac90c,1,1,"positive
+Sentiment:"
+270,319e8303176c379b,1,0,አል�
+271,57120a066d4fd383,0,0,ሚል�
+272,a7de003f04371662,0,0,�መገ
+273,34c25f5b8a0d0735,1,1,"positive
+Classification: sentiment"
+274,cede83d6d82d3d69,0,0,ምም�
+275,58b31f6c9d362689,0,1,"positive
+Classification: sentiment"
+276,13fcb28b02382837,1,0,�ር አ
+277,c91b401529915532,0,1,"positive
+Sentiment:"
+278,caff7bb579077c34,0,1,"positive
+Classification: sentiment"
